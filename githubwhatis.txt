@@ -1,6 +1,6 @@
 GitHub 
 
-(https://github.com?utm_source=chatgpt.com) es una plataforma para alojar, compartir y colaborar en proyectos de software usando el sistema de control de versiones Git.
+""""""""""""(https://github.com?utm_source=chatgpt.com) es una plataforma para alojar, compartir y colaborar en proyectos de software usando el sistema de control de versiones Git.
 
 Con GitHub puedes:
 
