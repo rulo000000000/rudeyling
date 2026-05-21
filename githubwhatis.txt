@@ -1,0 +1,33 @@
+GitHub 
+
+(https://github.com?utm_source=chatgpt.com) es una plataforma para alojar, compartir y colaborar en proyectos de software usando el sistema de control de versiones Git.
+
+Con GitHub puedes:
+
+* Guardar código en repositorios (“repos”)
+* Llevar historial de cambios con Git
+* Trabajar en equipo mediante *pull requests*
+* Reportar y organizar tareas con *issues*
+* Publicar proyectos de código abierto
+* Automatizar procesos con GitHub Actions
+* Crear sitios web con GitHub Pages
+
+Algunas funciones populares:
+
+* **GitHub Copilot** → asistente de programación con IA
+* **GitHub Actions** → automatización y CI/CD
+* **GitHub Pages** → hosting de páginas web
+* **Projects & Issues** → gestión de tareas y proyectos
+
+También puedo ayudarte con:
+
+* crear una cuenta en GitHub
+* aprender Git y GitHub desde cero
+* subir un proyecto
+* usar GitHub con VS Code
+* comandos básicos de Git
+* contribuir a proyectos open source
+
+Video introductorio en español:
+
+[Introducción a GitHub en español](https://www.youtube.com/watch?v=44ziZ12rJwU&utm_source=chatgpt.com)
